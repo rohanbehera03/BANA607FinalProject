@@ -1,0 +1,29 @@
+field,value,counts,percent
+region,Inland Empire,451,18.791666666666668
+region,San Diego,484,20.166666666666668
+region,Los Angeles,972,40.5
+region,Orange County,493,20.541666666666668
+device,App,1166,48.583333333333336
+device,Web,1234,51.416666666666664
+membership_tier,Premium,510,21.25
+membership_tier,Basic,1243,51.791666666666664
+membership_tier,Plus,647,26.958333333333332
+payment_method,Debit card,736,30.666666666666668
+payment_method,Credit card,1227,51.125
+payment_method,Digital wallet,437,18.208333333333332
+satisfaction_score,10.0,132,5.5
+satisfaction_score,5.0,226,9.416666666666666
+satisfaction_score,8.0,393,16.375
+satisfaction_score,7.0,910,37.916666666666664
+satisfaction_score,9.0,245,10.208333333333334
+satisfaction_score,4.0,91,3.7916666666666665
+satisfaction_score,6.0,355,14.791666666666666
+satisfaction_score,3.0,30,1.25
+satisfaction_score,2.0,15,0.625
+satisfaction_score,1.0,3,0.125
+renewed,0,1294,53.916666666666664
+renewed,1.0,1106,46.083333333333336
+ab_group,B,1191,49.625
+ab_group,A,1209,50.375
+satisfaction_imputed,0,1933,80.54166666666667
+satisfaction_imputed,1.0,467,19.458333333333332

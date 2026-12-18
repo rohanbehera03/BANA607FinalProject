@@ -1,0 +1,8 @@
+,Issue,Rows affected,Action taken
+0,Invalid ages,0,Set to missing
+1,Invalid household size,0,Set to missing
+2,Negative monthly spending,0,Set to missing
+3,Excessive monthly spending,0,Set to missing
+4,Implausible delivery times,0,Set to missing
+5,High-frequency customers,18,Retain
+6,Other plausible IQR outliers,437,Retain

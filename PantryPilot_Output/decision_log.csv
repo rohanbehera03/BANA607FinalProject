@@ -1,0 +1,23 @@
+Issue,Rows affected,Action taken,Reason,Alternative rejected
+Repeated export rows,36,Keep one exact copy.,Each account should count once.,Keep all copies or drop both.
+Spend stored as text,2400,Parse all dollar strings.,Dollar prefixes prevent arithmetic.,Drop currency-marked rows.
+Inconsistent region,380,"Map spelling, case and spaces.",Dictionary identifies the same category.,Treat aliases as new markets or tiers.
+Inconsistent membership_tier,150,"Map spelling, case and spaces.",Dictionary identifies the same category.,Treat aliases as new markets or tiers.
+Outside member age bounds,18,Set field to missing.,Membership starts at 18. Ages above 120 form a separate error cluster.,Guess the true value or delete the customer.
+Zero household size,3,Set field to missing.,The member counts as one person.,Guess the true value or delete the customer.
+Negative historical spend,4,Set field to missing.,Gross spend has no documented refund offset.,Guess the true value or delete the customer.
+Possible cents-as-dollars,6,Set field to missing.,Ordinary orders and test spend contradict these amounts.,Guess the true value or delete the customer.
+Implausible delivery averages,5,Set field to missing.,Five times are separated from the rest by several hundred minutes.,Guess the true value or delete the customer.
+Invalid ages,0,Set field to missing.,Membership starts at age 18 and ages above 120 are implausible.,Guess the correct age or delete the customer.
+Invalid household size,0,Set field to missing.,The household must include at least the customer.,Guess household size or delete the customer.
+Negative monthly spending,0,Set field to missing.,Negative spending is inconsistent with recorded purchasing activity.,Assume refunds or delete the customer.
+Excessive monthly spending,0,Set field to missing.,Order frequency and test-period spending do not support these amounts.,Assume a decimal error or delete the customer.
+Implausible delivery times,0,Set field to missing.,Delivery times are unusually high relative to distance from the hub.,Guess the correct delivery time or delete the customer.
+High-frequency customers,18,Retain legitimate extreme values.,Purchasing behavior is consistent with small offices and shared households.,Delete high-frequency customers.
+Other plausible IQR outliers,437,Retain original values.,Insufficient evidence of recording errors.,Delete all observations flagged by the IQR rule.
+Missing satisfaction,467,Fill device median and flag.,Survey invitation differs by device.,Overall mean or treating fills as responses.
+Unreported income,316,Keep unknown in CSV. Compare model scenarios.,Optional disclosure may depend on income itself.,Declare a group median to be actual income.
+Missing delivery observations,130,Use observed times for delivery analyses.,Random tracking outages are documented.,Fill times and narrow regional variation.
+Unknown age,18,Keep unknown. Use available records per analysis.,Other customer fields remain usable.,Fill an unknown field with a guess.
+Unknown household_size,3,Keep unknown. Use available records per analysis.,Other customer fields remain usable.,Fill an unknown field with a guess.
+Unknown avg_monthly_spend,10,Keep unknown. Use available records per analysis.,Other customer fields remain usable.,Fill an unknown field with a guess.

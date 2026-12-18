@@ -1,0 +1,20 @@
+,type,reason,pandas
+customer_id,Identifier,CustomerID is a unique number to identify one particular customer.,int64
+region,Categorical Nominal,"Regions are categories, they do not have a natural ranking.",str
+device,Categorical Nominal,App and Web are just ordering channels. There is no natural ranking.,str
+membership_tier,Categorical Ordinal,"Basic, Plus and Premium form increasing membership tiers.",str
+payment_method,Categorical Nominal,Payment methods do not have a natural ranking.,str
+tenure_months,Numeric Discrete,Customer Tenure is recorded in completed months.,int64
+age,Numeric Discrete,Customer Age is recorded in whole years.,int64
+household_size,Numeric Discrete,"Household size is counting people, which are typically counted in whole numbers.",int64
+household_income,Numeric Continuous,"Household income is measured in thousands of dollars and cents, therefore contains decimals.",float64
+orders_per_month,Numeric Continuous,"A six-month average of order counts can be fractional, although this export is rounded to whole orders.",int64
+avg_monthly_spend,Numeric Continuous,"A six-month average of monthly spending is a monetary amount which contains dollars and cents, therefore contains decimals.",str
+promo_emails_opened,Numeric Continuous,"A monthly average of emails opened can be fractional, although this export records a whole number of opened emails.",int64
+support_tickets,Numeric Discrete,A six-month average of tickets opened are individual requests by the customer.,int64
+distance_to_hub_miles,Numeric Continuous,Distance from customer location to hub is measured in miles which can have decimal values.,float64
+delivery_time_min,Numeric Continuous,Delivery time minutes can contain partial minutes in decimal values.,float64
+satisfaction_score,Categorical Ordinal,Customers can give a satisfaction score from 1 to 10 without guaranteed equal spacing.,float64
+renewed,Categorical Nominal,"Zero and one identify two renewal outcomes, either no or yes.",int64
+ab_group,Categorical Nominal,Groups A and B identify checkout versions.,str
+test_spend,Numeric Continuous,Test-period spending is a monetary amount measured in dollars and cents so it contains decimals.,float64

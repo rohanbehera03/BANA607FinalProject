@@ -1,0 +1,47 @@
+field,value,raw,clean_labels
+region,Inland Empire,381,451.0
+region,San Diego,422,484.0
+region,L.A.,42,0.0
+region,Los Angeles,833,972.0
+region,IE,35,0.0
+region,Inland Empire ,22,0.0
+region,Orange County,414,493.0
+region,inland empire,21,0.0
+region,los angeles,29,0.0
+region,Los Angeles ,36,0.0
+region,San Diego ,19,0.0
+region,LA,45,0.0
+region,OC,38,0.0
+region,orange county,25,0.0
+region,Orange Cnty,23,0.0
+region,SD,20,0.0
+region,san diego,31,0.0
+device,App,1178,1166.0
+device,Web,1258,1234.0
+membership_tier,Premium,489,510.0
+membership_tier,Basic,1183,1243.0
+membership_tier,BASIC,40,0.0
+membership_tier,basic,39,0.0
+membership_tier,Plus,614,647.0
+membership_tier,plus,18,0.0
+membership_tier,PLUS,25,0.0
+membership_tier,premium,17,0.0
+membership_tier,Premium ,11,0.0
+payment_method,Debit card,749,736.0
+payment_method,Credit card,1244,1227.0
+payment_method,Digital wallet,443,437.0
+satisfaction_score,10.0,133,132.0
+satisfaction_score,5.0,229,226.0
+satisfaction_score,8.0,398,393.0
+satisfaction_score,7.0,448,443.0
+satisfaction_score,,480,467.0
+satisfaction_score,9.0,248,245.0
+satisfaction_score,4.0,92,91.0
+satisfaction_score,6.0,358,355.0
+satisfaction_score,3.0,31,30.0
+satisfaction_score,2.0,15,15.0
+satisfaction_score,1.0,4,3.0
+renewed,0,1316,1294.0
+renewed,1.0,1120,1106.0
+ab_group,B,1212,1191.0
+ab_group,A,1224,1209.0

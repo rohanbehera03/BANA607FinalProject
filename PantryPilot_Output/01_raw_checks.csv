@@ -1,0 +1,17 @@
+,count
+rows,2436
+columns,19
+unique IDs,2400
+duplicate copies,36
+rows in duplicate sets,72
+conflicting IDs after removing exact copies,0
+noncanonical region,386
+noncanonical tier,150
+currency-marked rows,66
+age under 18,2
+age 999,15
+age over 120 excluding 999,2
+zero household,3
+negative spend,4
+spend above $10000,6
+delivery above 300 min,5

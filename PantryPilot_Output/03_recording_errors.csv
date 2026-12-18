@@ -1,0 +1,6 @@
+,Variable,Issue identified,Records affected
+0,Age,Ages below 18 or above 120,0
+1,Household size,Household size below 1,0
+2,Average monthly spend,Negative spending amounts,0
+3,Average monthly spend,"Spending above $10,000",0
+4,Delivery time,Average delivery times above 300 minutes,0

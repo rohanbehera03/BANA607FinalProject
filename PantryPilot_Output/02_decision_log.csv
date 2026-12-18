@@ -1,0 +1,5 @@
+,Issue,Rows affected,Action taken,Reason,Alternative rejected
+0,Repeated export rows,36,Keep one exact copy.,Each account should count once.,Keep all copies or drop both.
+1,Spend stored as text,2400,Parse all dollar strings.,Dollar prefixes prevent arithmetic.,Drop currency-marked rows.
+2,Inconsistent region,380,"Map spelling, case and spaces.",Dictionary identifies the same category.,Treat aliases as new markets or tiers.
+3,Inconsistent membership_tier,150,"Map spelling, case and spaces.",Dictionary identifies the same category.,Treat aliases as new markets or tiers.

@@ -1,0 +1,11 @@
+,,large spend accounts,long delivery accounts,frequent buyers
+max,avg_monthly_spend,40154.0,,865.29
+max,delivery_time_min,,1274.9,
+max,distance_to_hub_miles,,10.0,
+max,orders_per_month,8.0,,26.0
+max,test_spend,355.24,,872.74
+min,avg_monthly_spend,13906.0,,601.89
+min,delivery_time_min,,694.7,
+min,distance_to_hub_miles,,3.1,
+min,orders_per_month,2.0,,18.0
+min,test_spend,116.08,,502.14

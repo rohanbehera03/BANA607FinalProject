@@ -1,0 +1,5 @@
+,tenure_months,age,household_size,household_income,orders_per_month,avg_monthly_spend,promo_emails_opened,support_tickets,distance_to_hub_miles,delivery_time_min,satisfaction_score,test_spend
+0,9.0,38.0,2.0,60.1,4.0,200.58,2.0,1.0,2.8,41.0,7.0,170.02
+1,,,,74.6,,230.49,,,,,,193.89
+2,,,,,,,,,,,,242.25
+3,,,,,,,,,,,,278.6

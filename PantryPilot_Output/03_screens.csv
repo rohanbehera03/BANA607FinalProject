@@ -1,0 +1,13 @@
+,Variable,Lower bound,Upper bound,IQR outliers,Z-score outliers
+0,tenure_months,-13.5,46.5,75,35
+1,age,9.5,69.5,6,5
+2,household_size,0.5,4.5,197,20
+3,household_income,-7.59,172.91,40,18
+4,orders_per_month,-3.0,13.0,29,27
+5,avg_monthly_spend,-16.49,510.58,41,26
+6,promo_emails_opened,-1.0,7.0,22,22
+7,support_tickets,-3.0,5.0,23,23
+8,distance_to_hub_miles,-5.05,17.95,96,32
+9,delivery_time_min,11.1,75.9,59,24
+10,satisfaction_score,3.0,11.0,18,3
+11,test_spend,-23.46,485.63,35,22
